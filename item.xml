@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="#1A1828"
+    android:padding="12dp"
+    android:layout_marginBottom="8dp">
+
+    <!-- Barre colorée à gauche -->
+    <View
+        android:layout_width="4dp"
+        android:layout_height="match_parent"
+        android:background="#E8B86D"
+        android:layout_marginEnd="12dp"/>
+
+    <!-- Infos session -->
+
+    <!-- Durée à droite -->
+    <LinearLayout
+        android:layout_width="290dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <!-- Nom du livre -->
+        <TextView
+            android:id="@+id/idLivre"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📖 Le Nom de Livre"
+            android:textColor="#FFFFFE"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <!-- Date + pages -->
+        <TextView
+            android:id="@+id/idDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Aujourd'hui • N pages"
+            android:textColor="#A7A9BE"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/idDuree"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0h 00m"
+        android:textSize="13sp"
+        android:textColor="#E8B86D"
+        android:background="#2A2440"
+        android:padding="6dp"/>
+
+</LinearLayout>

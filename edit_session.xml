@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F0E17"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <!-- Bouton retour -->
+        <Button
+            android:id="@+id/btnRetour"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="←"
+            android:backgroundTint="@android:color/transparent"
+            android:textColor="#E8B86D"
+            android:textSize="22sp" />
+
+        <!-- Titre -->
+
+        <!-- Bouton supprimer -->
+        <TextView
+            android:layout_width="1dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text=" Modifier Session"
+            android:textColor="#FFFFFE"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnDelete"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@android:color/transparent"
+            android:text="🗑"
+            android:textColor="#EB5757"
+            android:textSize="18sp" />
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:letterSpacing="0.1"
+        android:text="TITRE DU LIVRE"
+        android:textColor="#A7A9BE"
+        android:textSize="11sp" 
+        android:paddingTop="20dp"/>
+
+    <EditText
+        android:id="@+id/editTitre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:background="#1A1828"
+        android:padding="12dp"
+        android:textColor="#FFFFFE"
+        android:textColorHint="#4A4860" />
+    <!-- Label Durée -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:letterSpacing="0.1"
+        android:text="DURÉE (MINUTES)"
+        android:textColor="#A7A9BE"
+        android:textSize="11sp"/>
+
+
+    <EditText
+        android:id="@+id/editDuree"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:background="#1A1828"
+        android:inputType="number"
+        android:padding="12dp"
+        android:textColor="#FFFFFE"
+        android:textColorHint="#4A4860" />
+    <!-- Label Pages -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:letterSpacing="0.1"
+        android:text="PAGES LUES"
+        android:textColor="#A7A9BE"
+        android:textSize="11sp" />
+
+
+    <EditText
+        android:id="@+id/editPages"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:background="#1A1828"
+        android:padding="12dp"
+        android:textColor="#FFFFFE"
+        android:textColorHint="#4A4860" />
+    <!--Date-->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:letterSpacing="0.1"
+        android:text="DATE"
+        android:textColor="#A7A9BE"
+        android:textSize="11sp"/>
+
+    <EditText
+        android:id="@+id/editDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:background="#1A1828"
+        android:padding="12dp"
+        android:textColor="#FFFFFE"
+        android:textColorHint="#4A4860"/>
+
+
+
+    <!-- Label Notes -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:letterSpacing="0.1"
+        android:text="NOTES"
+        android:textColor="#A7A9BE"
+        android:textSize="11sp"/>
+
+    <!-- EditText Notes -->
+    <EditText
+        android:id="@+id/editNotes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:background="#1A1828"
+        android:gravity="top"
+        android:hint="Ajouter une remarque..."
+        android:minLines="3"
+        android:padding="12dp"
+        android:textColor="#FFFFFE"
+        android:textColorHint="#4A4860" />
+    <!-- Bouton Mettre à jour -->
+
+    <!-- Bouton Supprimer -->
+
+    <Button
+        android:id="@+id/btnUpdate"
+        android:layout_width="match_parent"
+        android:layout_height="62dp"
+        android:layout_marginBottom="12dp"
+        android:backgroundTint="#6FCF97"
+        android:padding="12dp"
+        android:text=" METTRE À JOUR"
+        android:textColor="#FFFFFE"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+
+</LinearLayout>
